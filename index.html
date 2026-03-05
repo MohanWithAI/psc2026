@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Solar Savings Calculator | Polaris Power</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body class="bg-gray-50">
+
+<!-- HERO SECTION -->
+
+<section class="bg-yellow-500 text-white py-12 text-center">
+
+<h1 class="text-4xl font-bold mb-4">
+Find Out How Much You Can Save With Solar
+</h1>
+
+<p class="text-lg">
+Enter your EB bill and see your solar savings instantly
+</p>
+
+<p class="mt-3 text-sm">
+Servicing Chennai • Chengalpattu • Kanchipuram • Tiruvallur
+</p>
+
+</section>
+
+<!-- INPUT SECTION -->
+
+<section class="max-w-xl mx-auto bg-white p-8 shadow-lg mt-8 rounded">
+
+<h2 class="text-xl font-bold mb-4">
+Solar Savings Calculator
+</h2>
+
+<label class="block mb-2">Select City</label>
+
+<select id="city" class="w-full p-3 border rounded mb-4">
+
+<option>Chennai</option>
+<option>Chengalpattu</option>
+<option>Kanchipuram</option>
+<option>Tiruvallur</option>
+
+</select>
+
+<label class="block mb-2">Enter Bi-Monthly EB Bill (₹)</label>
+
+<input id="bill" type="number"
+placeholder="1500"
+class="w-full p-3 border rounded mb-6">
+
+<button onclick="openLeadForm()"
+class="bg-yellow-500 text-white w-full py-3 rounded text-lg">
+
+Calculate Savings
+
+</button>
+
+</section>
+
+<!-- LEAD POPUP -->
+
+<div id="leadPopup"
+class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden">
+
+<div class="bg-white p-8 rounded shadow-lg max-w-sm w-full">
+
+<h3 class="text-xl font-bold mb-4">
+Enter your details to see results
+</h3>
+
+<input id="name"
+placeholder="Full Name"
+class="w-full border p-3 mb-3 rounded">
+
+<input id="phone"
+placeholder="Phone Number"
+class="w-full border p-3 mb-5 rounded">
+
+<button onclick="calculateSolar()"
+class="bg-yellow-500 text-white w-full py-3 rounded">
+
+Show My Solar Savings
+
+</button>
+
+</div>
+
+</div>
+
+<!-- RESULT SECTION -->
+
+<section id="resultSection"
+class="hidden max-w-4xl mx-auto mt-12">
+
+<h2 class="text-3xl font-bold text-center mb-8">
+Your Solar Savings Report
+</h2>
+
+<div class="grid md:grid-cols-4 gap-6 text-center">
+
+<div class="bg-white p-5 shadow rounded">
+
+<h3 class="text-xl font-bold" id="solarSize"></h3>
+<p>Solar System</p>
+
+</div>
+
+<div class="bg-white p-5 shadow rounded">
+
+<h3 id="systemCost"></h3>
+<p>System Cost</p>
+
+</div>
+
+<div class="bg-white p-5 shadow rounded">
+
+<h3 id="subsidy"></h3>
+<p>Government Subsidy</p>
+
+</div>
+
+<div class="bg-white p-5 shadow rounded">
+
+<h3 id="investment"></h3>
+<p>Your Investment</p>
+
+</div>
+
+</div>
+
+<div class="mt-10">
+
+<canvas id="savingsChart"></canvas>
+
+</div>
+
+</section>
+
+<!-- CTA SECTION -->
+
+<section class="text-center py-12 mt-16 bg-white">
+
+<h2 class="text-2xl font-bold mb-4">
+
+Ready to reduce your electricity bill?
+
+</h2>
+
+<p class="mb-4">
+Get a FREE solar site visit consultation
+</p>
+
+<a href="tel:+919884098808"
+class="bg-yellow-500 text-white px-8 py-4 rounded text-lg">
+
+Call Now +91 9884098808
+
+</a>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
